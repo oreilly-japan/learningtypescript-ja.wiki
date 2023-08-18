@@ -1,0 +1,11 @@
+# 『初めてのTypeScript』の正誤表
+
+下記の誤りがありました。お詫びして訂正いたします。
+
+本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
+
+### 第1刷
+
+|頁                    |誤           |正  |
+|:--                   |:--          |:-- |
+|8章 P.114 15行目  |`new WithMethod().myProperty === new WithMethod().myProperty; // false` |`new WithProperty().myProperty === new WithProperty().myProperty; // false` |
