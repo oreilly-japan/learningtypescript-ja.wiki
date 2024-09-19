@@ -8,4 +8,6 @@
 
 |頁                    |誤           |正  |
 |:--                   |:--          |:-- |
-|8章 P.114 15行目  |`new WithMethod().myProperty === new WithMethod().myProperty; // false` |`new WithProperty().myProperty === new WithProperty().myProperty; // false` |
+|5章 P.65 10行目       |報告しもらいたくはありません。 |報告してもらいたくはありません。 |
+|8章 P.114 15行目      |`new WithMethod().myProperty === new WithMethod().myProperty; // false` |`new WithProperty().myProperty === new WithProperty().myProperty; // false` |
+
